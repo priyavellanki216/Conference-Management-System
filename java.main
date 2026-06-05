@@ -1,0 +1,203 @@
+import java.util.ArrayList;
+import java.util.Scanner;
+
+class Conference {
+
+    int id;
+    String name;
+    String location;
+    String date;
+
+    Conference(int id,String name,String location,String date) {
+
+        this.id=id;
+        this.name=name;
+        this.location=location;
+        this.date=date;
+    }
+
+    @Override
+    public String toString() {
+
+        return "\nID: " + id +
+                "\nName: " + name +
+                "\nLocation: " + location +
+                "\nDate: " + date + "\n";
+    }
+}
+
+public class Main {
+
+    static ArrayList<Conference> conferences =
+            new ArrayList<>();
+
+    static Scanner sc =
+            new Scanner(System.in);
+
+    public static void addConference() {
+
+        System.out.print("Conference Name: ");
+        String name = sc.nextLine();
+
+        System.out.print("Location: ");
+        String location = sc.nextLine();
+
+        System.out.print("Date: ");
+        String date = sc.nextLine();
+
+        int id = conferences.size() + 1;
+
+        conferences.add(
+                new Conference(
+                        id,
+                        name,
+                        location,
+                        date
+                )
+        );
+
+        System.out.println("Conference Added Successfully");
+    }
+
+    public static void viewConference() {
+
+        if(conferences.isEmpty()) {
+
+            System.out.println(
+                    "No Conferences Found"
+            );
+
+            return;
+        }
+
+        for(Conference c : conferences) {
+
+            System.out.println(c);
+        }
+    }
+
+    public static void updateConference() {
+
+        System.out.print(
+                "Enter Conference ID: "
+        );
+
+        int id =
+                Integer.parseInt(
+                        sc.nextLine()
+                );
+
+        for(Conference c : conferences) {
+
+            if(c.id == id) {
+
+                System.out.print(
+                        "New Name: "
+                );
+                c.name = sc.nextLine();
+
+                System.out.print(
+                        "New Location: "
+                );
+                c.location = sc.nextLine();
+
+                System.out.print(
+                        "New Date: "
+                );
+                c.date = sc.nextLine();
+
+                System.out.println(
+                        "Conference Updated"
+                );
+
+                return;
+            }
+        }
+
+        System.out.println(
+                "Conference Not Found"
+        );
+    }
+
+    public static void deleteConference() {
+
+        System.out.print(
+                "Enter Conference ID: "
+        );
+
+        int id =
+                Integer.parseInt(
+                        sc.nextLine()
+                );
+
+        conferences.removeIf(
+                c -> c.id == id
+        );
+
+        System.out.println(
+                "Conference Deleted"
+        );
+    }
+
+    public static void main(String[] args) {
+
+        while(true) {
+
+            System.out.println(
+                    "\n===== CONFERENCE MANAGEMENT SYSTEM ====="
+            );
+
+            System.out.println(
+                    "1. Add Conference"
+            );
+            System.out.println(
+                    "2. View Conferences"
+            );
+            System.out.println(
+                    "3. Update Conference"
+            );
+            System.out.println(
+                    "4. Delete Conference"
+            );
+            System.out.println(
+                    "5. Exit"
+            );
+
+            System.out.print(
+                    "Enter Choice: "
+            );
+
+            int choice =
+                    Integer.parseInt(
+                            sc.nextLine()
+                    );
+
+            switch(choice) {
+
+                case 1:
+                    addConference();
+                    break;
+
+                case 2:
+                    viewConference();
+                    break;
+
+                case 3:
+                    updateConference();
+                    break;
+
+                case 4:
+                    deleteConference();
+                    break;
+
+                case 5:
+                    System.exit(0);
+
+                default:
+                    System.out.println(
+                            "Invalid Choice"
+                    );
+            }
+        }
+    }
+}
