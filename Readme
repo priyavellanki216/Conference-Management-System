@@ -1,0 +1,113 @@
+# Conference Management System
+
+A Java-based Conference Management System developed using Object-Oriented Programming principles to manage conferences, event scheduling, and participant information.
+
+## Overview
+
+The Conference Management System is designed to simplify conference administration by allowing users to:
+
+- Add new conferences
+- View conference details
+- Update conference information
+- Delete conferences
+- Manage participant records
+- Store conference data efficiently
+
+The project demonstrates core software engineering concepts including:
+
+- Object-Oriented Programming (OOP)
+- Data Structures
+- CRUD Operations
+- Software Development Lifecycle (SDLC)
+- Debugging and Testing
+- Java Collections Framework
+
+---
+
+## Features
+
+### Conference Management
+- Create conferences
+- View conference records
+- Update conference details
+- Delete conferences
+
+### Participant Management
+- Register participants
+- View participant details
+
+### System Features
+- Menu-driven console interface
+- Dynamic data storage using ArrayList
+- Input validation
+- Modular design
+
+---
+
+## Technologies Used
+
+- Java
+- OOP Concepts
+- ArrayList
+- Scanner Class
+- Collections Framework
+
+---
+
+## Project Structure
+
+ConferenceManagementSystem/
+│
+├── Main.java
+├── Conference.java
+├── Participant.java
+└── README.md
+
+---
+
+## Sample Output
+
+===== CONFERENCE MANAGEMENT SYSTEM =====
+
+1. Add Conference
+2. View Conferences
+3. Update Conference
+4. Delete Conference
+5. Exit
+
+Enter Choice: 1
+
+Enter Conference Name: AI Summit 2026
+Enter Location: Hyderabad
+Enter Date: 15-08-2026
+
+Conference Added Successfully!
+
+===== Conference List =====
+
+ID: 1
+Name: AI Summit 2026
+Location: Hyderabad
+Date: 15-08-2026
+
+---
+
+## Learning Outcomes
+
+- Applied Object-Oriented Programming principles
+- Implemented CRUD operations
+- Improved problem-solving skills
+- Developed software debugging and testing practices
+- Strengthened understanding of SDLC
+
+---
+
+## Author
+
+Lakshmi Priya Vellanki
+
+LinkedIn:
+https://www.linkedin.com/in/priyavellanki
+
+GitHub:
+https://github.com/priyavellanki216
